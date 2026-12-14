@@ -23,13 +23,13 @@
 <body>
 <main>
   <h1>Tailbase 静态站 · 部署骨架</h1>
-  <p class="ok">GitHub Actions → GitHub Pages 流水线已就位。</p>
+  <p class="ok">GitHub Actions → GitHub Pages 流水线已就位，一键发布已启用。</p>
   <ol>
-    <li>把设计稿 <code>pages/*.html</code> 与移动端 <code>pages/m-*.html</code> 复制进 <code>dist/</code></li>
-    <li>资源放 <code>dist/assets/</code>（CSS / JS / 图片，全部相对路径）</li>
-    <li>自定义 CSS / JS 与主站表单对接，等主站上线后再接入</li>
+    <li>设计稿放入 <code>src/pages/</code>（桌面 <code>*.html</code>、移动 <code>m-*.html</code>）</li>
+    <li>资源放入 <code>src/assets/</code>（CSS / JS / 图片，全部相对路径）</li>
+    <li>运行 <code>.\tools\publish.ps1 "更新说明"</code> 自动组装、校验、提交、发布</li>
   </ol>
-  <p>自定义域名就绪后，把 <code>CNAME.example</code> 重命名为 <code>CNAME</code> 再推送。</p>
+  <p>自定义 CSS / JS 与主站表单对接，等主站上线后再接入。</p>
   <!-- TODO(主站上线后)：表单 Ajax POST https://<主站域名>/wp-json/tailbase/v1/lead -->
   <!-- TODO(设计定稿)：引入 /assets/css/&lt;brand&gt;-theme.css 与 /assets/js/&lt;brand&gt;-main.js -->
 </main>

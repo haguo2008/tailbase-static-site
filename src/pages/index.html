@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tailbase 静态站 · 部署骨架</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+         font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+         background: #0b1220; color: #e8eefc; }
+  main { width: min(680px, 100%); background: rgba(255,255,255,.04);
+         border: 1px solid rgba(255,255,255,.12); border-radius: 20px; padding: 32px; }
+  h1 { margin: 0 0 8px; font-size: 24px; }
+  p { margin: 8px 0; line-height: 1.7; color: #aab6d0; font-size: 14px; }
+  code { background: rgba(255,255,255,.08); padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+  .ok { color: #7ee2a8; }
+  ol { color: #aab6d0; font-size: 14px; line-height: 1.9; padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tailbase 静态站 · 部署骨架</h1>
+  <p class="ok">GitHub Actions → GitHub Pages 流水线已就位，一键发布已启用。</p>
+  <ol>
+    <li>设计稿放入 <code>src/pages/</code>（桌面 <code>*.html</code>、移动 <code>m-*.html</code>）</li>
+    <li>资源放入 <code>src/assets/</code>（CSS / JS / 图片，全部相对路径）</li>
+    <li>运行 <code>.\tools\publish.ps1 "更新说明"</code> 自动组装、校验、提交、发布</li>
+  </ol>
+  <p>自定义 CSS / JS 与主站表单对接，等主站上线后再接入。</p>
+  <!-- TODO(主站上线后)：表单 Ajax POST https://<主站域名>/wp-json/tailbase/v1/lead -->
+  <!-- TODO(设计定稿)：引入 /assets/css/&lt;brand&gt;-theme.css 与 /assets/js/&lt;brand&gt;-main.js -->
+</main>
+</body>
+</html>

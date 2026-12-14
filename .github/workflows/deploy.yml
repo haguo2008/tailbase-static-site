@@ -20,6 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Build static output
+        run: node tools/build-static.mjs
+
       - name: Validate static output
         run: |
           test -f dist/index.html
